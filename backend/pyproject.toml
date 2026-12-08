@@ -17,7 +17,7 @@ dependencies = [
     "psycopg[binary]>=3.3,<3.4",
     "redis>=6.4,<7",
     "celery[redis]>=5.7,<5.8",
-    "httpx>=0.28,<0.29",
+    "httpx>=0.28,<0.30",
     "python-multipart>=0.0.34,<0.0.35",
 ]
 
