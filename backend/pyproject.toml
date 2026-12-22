@@ -9,7 +9,7 @@ description = "ResearchMate - AI Research & Knowledge Assistant (backend)"
 requires-python = ">=3.12,<3.14"
 dependencies = [
     "fastapi>=0.165,<0.166",
-    "uvicorn[standard]>=0.56,<0.57",
+    "uvicorn[standard]>=0.56,<0.59",
     "pydantic>=2.14,<2.15",
     "pydantic-settings>=2.16,<2.17",
     "sqlalchemy[asyncio]>=2.0.59,<2.1",
